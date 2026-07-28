@@ -1,4 +1,5 @@
-# Como iniciar:
+# Este projeto foi criado inteiramente no Databricks
+## Como iniciar:
 Existem 2 maneiras de executar este projeto.
 - Primeira maneira: Execute o notebook "Run - ETL Pipeline", por favor leia a instrução inicial para que tudo execute conforme o esperado.
 - Segunda maneira: 
